@@ -1,0 +1,39 @@
+{
+  "Name": "Naturalistic Music EEG Dataset - Hindi (NMED-H)",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "derivative",
+  "Version": "1.0.0",
+  "License": "CC-BY-3.0",
+  "Authors": [
+    "Blair Kaneshiro",
+    "Duc T. Nguyen",
+    "Jacek P. Dmochowski",
+    "Anthony M. Norcia",
+    "Jonathan Berger"
+  ],
+  "EthicsApprovals": [
+    "This research was approved by the Stanford University Institutional Review Board. All participants delivered written informed consent prior to completing any experimental interventions."
+  ],
+  "HowToAcknowledge": "Please cite Naturalistic Music EEG Dataset - Hindi (NMED-H), Stanford Digital Repository (10.25740/sd922db3535), and Kaneshiro et al. (2020), doi:10.1016/j.neuroimage.2020.116559.",
+  "ReferencesAndLinks": [
+    "https://doi.org/10.1016/j.neuroimage.2020.116559"
+  ],
+  "SourceDatasets": [
+    {
+      "DOI": "10.25740/sd922db3535",
+      "URL": "https://purl.stanford.edu/sd922db3535/version/1",
+      "Version": "2.3.0"
+    },
+    "10.25740/sd922db3535"
+  ],
+  "GeneratedBy": [
+    {
+      "Name": "EGI Net Station Waveform Tools",
+      "Description": "Upstream zero-phase 0.3-50 Hz bandpass filtering and temporal downsampling from the 1 kHz acquisition rate to the deposited 125 Hz rate."
+    },
+    {
+      "Name": "nemar-digestion-framework NMED-H MAT-to-BIDS converter",
+      "Description": "Converted each deposited continuous MATLAB recording to BrainVision, removed measurement dates, and translated documented DIN_1 triggers to BIDS events without changing signal samples."
+    }
+  ]
+}

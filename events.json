@@ -1,0 +1,19 @@
+{
+  "onset": {
+    "Description": "Event onset relative to recording start",
+    "Units": "s"
+  },
+  "duration": {
+    "Description": "Event duration",
+    "Units": "s"
+  },
+  "sample": {
+    "Description": "Zero-based event sample in the deposited 125 Hz recording"
+  },
+  "trial_type": {
+    "Description": "Documented stimulus condition/song, audio timing click, behavioral rating response, spacebar, ratings start, or an otherwise undocumented upstream trigger code"
+  },
+  "value": {
+    "Description": "Numeric DIN trigger code retained from the source recording"
+  }
+}

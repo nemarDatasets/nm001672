@@ -1,0 +1,63 @@
+Brain Vision Data Exchange Marker File, Version 1.0
+; Exported using pybv 0.8.1
+
+[Common Infos]
+Codepage=UTF-8
+DataFile=sub-S15_ses-first_task-music_eeg.eeg
+
+[Marker Infos]
+; Each entry: Mk<Marker number>=<Type>,<Description>,<Position in data points>,
+;             <Size in data points>, <Channel number (0 = marker is related to all channels)>
+;             <Date (YYYYMMDDhhmmssuuuuuu)>
+; Fields are delimited by commas, some fields might be omitted (empty).
+; Commas in type or description text are coded as "\1".
+Mk1=Stimulus,S126,1719,1,0
+Mk2=Stimulus,S126,5659,1,0
+Mk3=Stimulus,S 10,5934,1,0
+Mk4=Stimulus,S 22,6061,1,0
+Mk5=Stimulus,S128,6195,1,0
+Mk6=Stimulus,S128,13695,1,0
+Mk7=Stimulus,S128,21195,1,0
+Mk8=Stimulus,S128,28695,1,0
+Mk9=Stimulus,S128,36194,1,0
+Mk10=Stimulus,S 11,39440,1,0
+Mk11=Stimulus,S  7,40924,1,0
+Mk12=Stimulus,S  8,41188,1,0
+Mk13=Stimulus,S  9,42011,1,0
+Mk14=Stimulus,S  7,42440,1,0
+Mk15=Stimulus,S 10,43433,1,0
+Mk16=Stimulus,S 25,43559,1,0
+Mk17=Stimulus,S128,43692,1,0
+Mk18=Stimulus,S128,51191,1,0
+Mk19=Stimulus,S128,58691,1,0
+Mk20=Stimulus,S128,66191,1,0
+Mk21=Stimulus,S128,73691,1,0
+Mk22=Stimulus,S 11,77063,1,0
+Mk23=Stimulus,S  8,77841,1,0
+Mk24=Stimulus,S  5,78607,1,0
+Mk25=Stimulus,S  8,78977,1,0
+Mk26=Stimulus,S  8,79181,1,0
+Mk27=Stimulus,S 10,79687,1,0
+Mk28=Stimulus,S 36,79813,1,0
+Mk29=Stimulus,S128,79945,1,0
+Mk30=Stimulus,S128,87445,1,0
+Mk31=Stimulus,S128,94945,1,0
+Mk32=Stimulus,S128,102444,1,0
+Mk33=Stimulus,S128,109944,1,0
+Mk34=Stimulus,S 11,113942,1,0
+Mk35=Stimulus,S  6,114664,1,0
+Mk36=Stimulus,S  7,114857,1,0
+Mk37=Stimulus,S  5,115104,1,0
+Mk38=Stimulus,S  7,115370,1,0
+Mk39=Stimulus,S 10,116297,1,0
+Mk40=Stimulus,S 31,116423,1,0
+Mk41=Stimulus,S128,116556,1,0
+Mk42=Stimulus,S128,124056,1,0
+Mk43=Stimulus,S128,131556,1,0
+Mk44=Stimulus,S128,139056,1,0
+Mk45=Stimulus,S128,146555,1,0
+Mk46=Stimulus,S 11,149552,1,0
+Mk47=Stimulus,S  1,150210,1,0
+Mk48=Stimulus,S  2,150620,1,0
+Mk49=Stimulus,S  1,150849,1,0
+Mk50=Stimulus,S  3,151236,1,0

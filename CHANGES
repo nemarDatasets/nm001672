@@ -1,0 +1,3 @@
+1.0.0 2026-12-15
+  - Converted all continuous minimally preprocessed source EEG recordings to BIDS BrainVision.
+  - Added documented DIN trigger events, source/version metadata, rights, ethics, and conversion scope.

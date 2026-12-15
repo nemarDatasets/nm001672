@@ -1,0 +1,31 @@
+{
+  "TaskName": "music",
+  "Manufacturer": "Electrical Geodesics, Inc. (EGI)",
+  "PowerLineFrequency": "n/a",
+  "SamplingFrequency": 125.0,
+  "SoftwareFilters": {
+    "Net Station Waveform Tools zero-phase bandpass filter": {
+      "HighpassFilter": {
+        "HalfAmplitudeCutoffHz": 0.3
+      },
+      "LowpassFilter": {
+        "HalfAmplitudeCutoffHz": 50.0
+      }
+    }
+  },
+  "RecordingDuration": 1202.304,
+  "RecordingType": "continuous",
+  "EEGReference": "vertex reference (E129, deposited as a row of zeros)",
+  "EEGGround": "n/a",
+  "EEGPlacementScheme": "n/a",
+  "EEGChannelCount": 129,
+  "EOGChannelCount": 0,
+  "ECGChannelCount": 0,
+  "EMGChannelCount": 0,
+  "MiscChannelCount": 0,
+  "TriggerChannelCount": 0,
+  "TaskDescription": "Attentive listening to four assigned full-length Hindi pop-song stimuli, followed after each song by ratings of pleasantness, musicality, order, and interest.",
+  "ManufacturersModelName": "GES 300 with Net Amps 300 amplifier",
+  "CapManufacturer": "Electrical Geodesics, Inc. (EGI)",
+  "CapManufacturersModelName": "128-channel HCGSN 110 or HCGSN 130 net"
+}
