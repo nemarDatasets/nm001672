@@ -34,5 +34,6 @@
       "Name": "nemar-digestion-framework NMED-H MAT-to-BIDS converter",
       "Description": "Converted each deposited continuous MATLAB recording to BrainVision, removed measurement dates, and translated documented DIN_1 triggers to BIDS events without changing signal samples."
     }
-  ]
+  ],
+  "DatasetDOI": "10.82901/nemar.nm001672"
 }
