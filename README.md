@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.nm001672-blue)](https://doi.org/10.82901/nemar.nm001672)
+
 # Naturalistic Music EEG Dataset - Hindi (NMED-H)
 
 Naturalistic Music EEG Dataset - Hindi (NMED-H) is a derivative BIDS conversion of the minimally preprocessed continuous EEG recordings in source release 2.3.0.
