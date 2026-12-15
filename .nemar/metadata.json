@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Naturalistic Music EEG Dataset - Hindi (NMED-H)",
-  "description": "A BIDS derivative conversion of the Naturalistic Music EEG Dataset - Hindi (NMED-H). It contains 97 continuous 128-channel EEG recordings from 48 participants who listened to full-length Hindi pop songs, including intact, reversed, phase-scrambled and measure-shuffled versions, and then rated them. The recordings were bandpass filtered at 0.3-50 Hz and downsampled to 125 Hz upstream, and are accompanied by events derived from the DIN_1 triggers.",
-  "methods_description": "EEG was acquired with EGI GES 300 / Net Amps 300 equipment and 128-channel HCGSN 110 or 130 nets with vertex reference at 1 kHz. Upstream, EGI Net Station Waveform Tools applied a zero-phase 0.3-50 Hz bandpass filter and downsampled the data to 125 Hz. The MATLAB recordings were converted to BrainVision format, and DIN_1 triggers were translated into BIDS events without changing signal samples.",
+  "description": "A BIDS derivative conversion of the Naturalistic Music EEG Dataset - Hindi (NMED-H), containing 97 continuous 128-channel EEG recordings from 48 participants listening to full-length Hindi pop songs. The songs were presented in intact, reversed, phase-scrambled, and measure-shuffled versions. The recordings were bandpass filtered (0.3-50 Hz) and downsampled to 125 Hz upstream, and total about 32.4 hours. Events were derived from DIN_1 triggers.",
+  "methods_description": "EEG was acquired with EGI GES 300 / Net Amps 300 amplifiers and 128-channel HCGSN 110 or 130 nets with vertex reference at 1 kHz. Upstream processing applied a zero-phase 0.3-50 Hz bandpass filter and downsampling to 125 Hz using EGI Net Station Waveform Tools. Participants listened attentively to full-length songs and then gave ratings. MATLAB recordings were converted to BrainVision format, and DIN_1 triggers were converted to BIDS events.",
   "license": "CC-BY-3.0",
   "dataset_type": "derivative",
   "authors": {
@@ -24,10 +24,10 @@
       "term": "naturalistic stimuli"
     },
     {
-      "term": "Hindi pop songs"
+      "term": "beat perception"
     },
     {
-      "term": "beat perception"
+      "term": "Hindi pop songs"
     },
     {
       "term": "Electroencephalography",
@@ -72,7 +72,8 @@
     ".md",
     ".tsv",
     ".vhdr",
-    ".vmrk"
+    ".vmrk",
+    ".yml"
   ],
-  "source_hash": "4b62f07a449a703dc53815e66538ba1ed4151c42645a80c357d48d29033e0f5a"
+  "source_hash": "d9c9f76cf3ffdcc2ea843be17372442db9c64e117b3188c84674a79352519567"
 }
