@@ -1,0 +1,78 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Blair Kaneshiro": {},
+    "Duc T. Nguyen": {},
+    "Jacek P. Dmochowski": {},
+    "Anthony M. Norcia": {},
+    "Jonathan Berger": {}
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.25740/sd922db3535",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1016/j.neuroimage.2020.116559",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001672",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001672",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "Naturalistic Music EEG Dataset - Hindi (NMED-H)",
+  "license": "CC-BY-3.0",
+  "dataset_type": "derivative",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "eeg"
+  ],
+  "resource_type_specific": "EEG Dataset",
+  "sizes": [
+    "7.00 GB (98 files)"
+  ],
+  "formats": [
+    ".eeg",
+    ".html",
+    ".json",
+    ".md",
+    ".tsv",
+    ".vhdr",
+    ".vmrk"
+  ],
+  "description": "A BIDS derivative conversion of continuous EEG recordings from the Naturalistic Music EEG Dataset - Hindi (NMED-H). It contains 97 recordings from 48 participants who listened attentively to full-length Hindi pop songs, including intact, reversed, phase-scrambled and measure-shuffled versions, and then rated them. The data were bandpass filtered (0.3-50 Hz) and downsampled to 125 Hz upstream, and are provided with trigger-derived events.",
+  "methods_description": "EEG was acquired with EGI GES 300 / Net Amps 300 equipment and 128-channel HCGSN nets with vertex reference at 1 kHz. Upstream, the data were zero-phase bandpass filtered (0.3-50 Hz) and downsampled to 125 Hz using EGI Net Station Waveform Tools. The recordings were converted from MATLAB to BrainVision format, and DIN_1 triggers were translated into BIDS events.",
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "music"
+    },
+    {
+      "term": "naturalistic stimuli"
+    },
+    {
+      "term": "Hindi pop songs"
+    },
+    {
+      "term": "beat perception"
+    },
+    {
+      "term": "Electroencephalography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
+    }
+  ],
+  "source_hash": "a38d9a4ebb96a07a33610699c3148a712a2255faaa9d0f059e25ce0c2c816db8"
+}
